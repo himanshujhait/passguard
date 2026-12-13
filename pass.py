@@ -1,5 +1,5 @@
 import string
-print(" ===========================WELCOME TO PASSWORD CHECKER==================================\n\n ")
+print(" ===========================WELCOME TO PASSWORD CHECKER==========================\n\n ")
 
 x=(input("Enter your pass: "))
 pun=string.punctuation
