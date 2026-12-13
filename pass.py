@@ -21,54 +21,54 @@ else :
     rate +=3
     op=op+"len    passed✅\n"
 
-flag=False
-flag1=False
-flag2=False
-flag4=False
+isupper=False
+islower=False
+isnumeric=False
+ispun=False
 for ch in x:
     if (ch.isupper()==True):
-            flag=True
+            isupper=True
     if (ch.islower()==True):
-            flag1=True
+            islower=True
     if (ch.isnumeric()==True):
-        flag2=True
+        isnumeric=True
     if (ch in pun):
-        flag4=True
+        ispun=True
 
-if (flag==True):
+if (isupper==True):
     op=op+"uppercase    passed✅\n"
     rate+=1
 else :
     op=op+"Add atleast 1 uppercase \n"
     rate-=1
-if (flag1==True):
+if (islower==True):
     op=op+"lowercase    passed✅\n"
     rate+=1
 else :
     op=op+"Add atleast 1 lowercase \n"
     rate-=1
 
-if (flag2==True):
+if (isnumeric==True):
     op=op+"Numeric    passed✅\n"
     rate+=1
 else :
     op=op+"Add atleast 1 number \n"
     rate-=1
-if (flag4==True):
+if (ispun==True):
     op=op+"special_char    passed✅\n"
     rate+=1
 else :
     op=op+"Add atleast 1 special character \n"
     rate-=1
 
-flag3=False
+iscommon=False
 with open("commonpass.txt","r") as f:
     content=f.readlines()
     for i in content:
         if i.strip()==x:
-            flag3=True
+            iscommon=True
 
-if flag3==False:
+if iscommon==False:
     rate+=2
     op+="No_common_pass    passed✅ \n"
 
@@ -76,12 +76,12 @@ else:
     op+="create a unique password\n"
     rate-=2
 
-flag5=False
+isrepeat=False
 for i in range (l-2):
     if(x[i]==x[i+1]==x[i+2]):
-        flag5=True
+        isrepeat=True
         
-if ((l==len(set(x)) or l==len(set(x))+1 or l==len(set(x))+2 or l==len(set(x))+3) and flag5==False):
+if ((l==len(set(x)) or l==len(set(x))+1 or l==len(set(x))+2 or l==len(set(x))+3) and isrepeat==False):
     op+="No_repeatation    passed✅ \n"
     rate+=1
 
