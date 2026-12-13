@@ -37,4 +37,42 @@
 - 🌿 **Merging two branches:** combining work from different branches into one
 - ➕ **...and many more** as I keep exploring Git and GitHub
 
+## 📊 How the Score Works
+
+The maximum score is **10**. The score can go **below zero** when a password fails many checks.
+
+| Check | If passed | If failed |
+|---|---|---|
+| Length under 10 | | -1 |
+| Length 10 to 12 | 0 | |
+| Length 13 to 14 | +2 | |
+| Length 15 or more | +3 | |
+| Has an uppercase letter | +1 | -1 |
+| Has a lowercase letter | +1 | -1 |
+| Has a number | +1 | -1 |
+| Has a special character | +1 | -1 |
+| Not in the common-password list | +2 | -2 |
+| No heavy repetition | +1 | -1 |
+
+**"No heavy repetition"** means two things are both true:
+
+1. No character appears 3 times in a row (like `aaa`)
+2. The number of distinct characters is within 3 of the password length
+
+### Rating bands
+
+| Score | Rating |
+|---|---|
+| 3 or less | VERY WEAK PASSWORD ☹️ |
+| 4 to 6 | WEAK PASSWORD 🥲 |
+| 7 to 9 | STRONG PASSWORD 🙂 |
+| 10 or more | THAT'S A PERFECT PASSWORD 😇 |
+
+---
+
+📬 Author
+Himanshu GitHub: @himanshujhait
+________________________________________
+⭐ If you liked this beginner project, a star would make my day!
+
 
